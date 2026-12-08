@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-An AI Engineering student passionate about software development and artificial intelligence, currently in my 2nd year at the National High School of Artificial Intelligence.
+An AI Engineering student passionate about software development and artificial intelligence, currently in my 3rd  year at the National High School of Artificial Intelligence.
 - I enjoy building projects that strengthen my understanding of AI/ML, data processing, and software engineering.
 - Working on continuous learning, skills expanding, and growing my network in the tech community.
 
